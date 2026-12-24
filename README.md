@@ -15,6 +15,7 @@
 - `registry/tokens.json` — All **2,500** unique projects whose primary blockchain is **Cardano**
 - `registry/blockchains.json` — Full 40-blockchain catalog metadata
 - `lean-proofs/TokenomicsInvariants.lean` — Formally verified invariants (Lean 4.37.1)
+- `rattle-contracts/` — Rattle (`.rt`) + AnTT (`.antt`) research-preview contract scaffolds (unverified until run with Rattle toolchain on Linux x86-64)
 - `crypto-inventory/` — 4-Category 5W1H Cryptographic Inventory + CycloneDX 1.6 CBOM + SAST scanner
 - `web/` — Zero-build GitHub Pages explorer (standalone)
 
